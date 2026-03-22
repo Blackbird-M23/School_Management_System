@@ -1,6 +1,6 @@
 # School Management System
 
-A Java Swing desktop application for managing common school operations such as:
+It was my Java project for 2nd year 2nd semester, where I built a Java Swing desktop application for managing common school operations such as:
 
 - Student add/update/delete flows
 - Teacher and student views
